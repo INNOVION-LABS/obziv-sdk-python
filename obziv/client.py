@@ -255,7 +255,7 @@ class ObzivClient:
             "Authorization": f"Bearer {self.api_key}",
             "X-API-Key": self.api_key,
             "Content-Type": "application/json",
-            "User-Agent": "obziv-sdk-python/0.1.1",
+            "User-Agent": "obziv-sdk-python/0.1.2",
         }
         tok = None
         try:
@@ -387,7 +387,7 @@ class ObzivClient:
             "Authorization": f"Bearer {self.api_key}",
             "X-API-Key": self.api_key,
             "Content-Type": "application/json",
-            "User-Agent": "obziv-sdk-python/0.1.1",
+            "User-Agent": "obziv-sdk-python/0.1.2",
         }
 
         for trace_id, spans in buffer.items():
